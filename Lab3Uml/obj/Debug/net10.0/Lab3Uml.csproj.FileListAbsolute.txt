@@ -1,0 +1,15 @@
+/workspaces/Lab_3/Lab3Uml/bin/Debug/net10.0/Lab3Uml
+/workspaces/Lab_3/Lab3Uml/bin/Debug/net10.0/Lab3Uml.deps.json
+/workspaces/Lab_3/Lab3Uml/bin/Debug/net10.0/Lab3Uml.runtimeconfig.json
+/workspaces/Lab_3/Lab3Uml/bin/Debug/net10.0/Lab3Uml.dll
+/workspaces/Lab_3/Lab3Uml/bin/Debug/net10.0/Lab3Uml.pdb
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.AssemblyInfoInputs.cache
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.AssemblyInfo.cs
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.csproj.CoreCompileInputs.cache
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.sourcelink.json
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.dll
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/refint/Lab3Uml.dll
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.pdb
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/Lab3Uml.genruntimeconfig.cache
+/workspaces/Lab_3/Lab3Uml/obj/Debug/net10.0/ref/Lab3Uml.dll
